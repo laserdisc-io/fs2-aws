@@ -66,7 +66,7 @@ object Dependencies {
   ) ++ LogModules.LogBack ++ LogModules.LogImpl
 
   val Trace4Cats = libraryDependencies +=
-    "io.janstenpickle" %% "trace4cats-core" % "0.14.7"
+    "io.janstenpickle" %% "trace4cats-core" % "0.14.8"
 
   // save redefining these over and over
   private[this] object LogModules {
